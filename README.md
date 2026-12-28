@@ -1,5 +1,7 @@
 # Static page blog in jekyll
 
+This blog is no longer updated. My current site is [midysmart.com](https://midysmart.com).
+
 Blog can be seen [here](https://mdyzma.github.io).
 
 This repo contains example blog generated with ruby static site generator:  [jekyll](https://jekyllrb.com) and liquid templating system.
